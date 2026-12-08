@@ -65,6 +65,4 @@ The dashboard provides insights into team performance, player statistics, match 
 
 Data Analytics | Power BI | 
 
----
 
-⭐ If you find this project useful, feel free to explore and star this repository!
